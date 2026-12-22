@@ -6,9 +6,9 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F6F2E9">
 <title>인연록(因緣錄) · 사주와 별자리로 읽는 함께 사는 시간</title>
-<meta name="description" content="인연록(因緣錄) — 사주와 별자리로 읽는, 반려동물과 보호자가 함께 사는 시간.">
+<meta name="description" content="인연록(因緣錄) — 반려동물과 보호자의 사주·별자리 궁합을 여덟 장 리포트와 행운 부적 카드로 무료로 풀어 보는 곳.">
 <meta property="og:title" content="인연록(因緣錄) · 사주와 별자리로 읽는 함께 사는 시간">
-<meta property="og:description" content="반려동물과 보호자의 사주·별자리 궁합을 진중하게 풀어 드립니다.">
+<meta property="og:description" content="반려동물과 보호자의 사주·별자리 궁합을 무료로 풀어 드립니다. 여덟 장 심화 리포트와 행운 부적 카드까지 바로 볼 수 있습니다.">
 <meta property="og:type" content="website">
 <!-- 웹 폰트 (일반 브라우저용). 불러오지 못해도 시스템 명조·고딕으로 그대로 표시됩니다. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -216,24 +216,20 @@ select:disabled{color:var(--faint)}
 .sumlist li{position:relative;padding-left:14px;font-size:14.5px;line-height:1.65;color:var(--ink-2)}
 .sumlist li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border:1px solid var(--gold);transform:rotate(45deg)}
 
-/* promo */
-.promo{margin:26px 0 6px;border:1px solid var(--gold);position:relative;padding:20px 18px 18px;
+/* free notice */
+.free-note{margin:26px 0 6px;border:1px solid var(--gold);position:relative;padding:20px 18px 18px;
   background:linear-gradient(180deg,rgba(197,160,89,.10),rgba(197,160,89,.02))}
-.promo::before{content:"";position:absolute;inset:4px;border:1px solid var(--gold-soft);pointer-events:none}
-.promo-badge{position:absolute;top:-10px;left:16px;background:var(--gold);color:#1B1A16;font-size:10.5px;letter-spacing:.2em;
+.free-note::before{content:"";position:absolute;inset:4px;border:1px solid var(--gold-soft);pointer-events:none}
+.free-badge{position:absolute;top:-10px;left:16px;background:var(--gold);color:#1B1A16;font-size:10.5px;letter-spacing:.2em;
   padding:3px 9px;font-weight:700}
-.promo h3{margin:4px 0 6px;font-family:var(--font-serif);font-size:19px;font-weight:700;letter-spacing:-.01em}
-.promo .desc{margin:0 0 12px;font-size:13px;color:var(--muted);line-height:1.65}
-.prices{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin-bottom:14px}
-.prices s{color:var(--faint);font-size:14px;text-decoration-thickness:1px}
-.prices .now{font-family:var(--font-serif);font-size:26px;font-weight:700;letter-spacing:-.02em}
-.prices .pct{font-size:11px;letter-spacing:.12em;border:1px solid var(--warn);color:var(--warn);padding:1px 6px;font-weight:700}
-.promo-actions{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
-.promo-actions .btn{font-size:14px;padding:12px 16px}
-.promo-actions .btn.primary{flex:1;min-width:160px}
-.promo ol{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:4px}
-.promo ol li{font-size:12.5px;color:var(--ink-2);padding-left:16px;position:relative}
-.promo ol li::before{content:"—";position:absolute;left:0;color:var(--gold-deep)}
+.free-note h3{margin:4px 0 6px;font-family:var(--font-serif);font-size:19px;font-weight:700;letter-spacing:-.01em}
+.free-note .desc{margin:0 0 12px;font-size:13px;color:var(--muted);line-height:1.65}
+.free-note ol{margin:0 0 14px;padding:0;list-style:none;display:grid;gap:4px}
+.free-note ol li{font-size:12.5px;color:var(--ink-2);padding-left:16px;position:relative}
+.free-note ol li::before{content:"—";position:absolute;left:0;color:var(--gold-deep)}
+.free-actions{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.free-actions .btn{font-size:14px;padding:12px 16px}
+.free-actions .btn.primary{flex:1;min-width:160px}
 
 /* report */
 .report{margin-top:30px}
@@ -309,17 +305,7 @@ select:disabled{color:var(--faint)}
 .foot{margin:34px 0 0;padding-top:14px;border-top:1px solid var(--line-strong);font-size:11.5px;color:var(--faint);line-height:1.8}
 .foot b{color:var(--muted);font-weight:600}
 
-/* modal + toast */
-.modal{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:18px;
-  background:rgba(12,13,17,.62);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
-.modal[hidden]{display:none}
-.modal-card{background:var(--paper);border:1px solid var(--gold);max-width:430px;width:100%;padding:24px 22px;
-  position:relative;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
-.modal-card::before{content:"";position:absolute;inset:5px;border:1px solid var(--gold-soft);pointer-events:none}
-.modal-card h3{margin:0 0 8px;font-family:var(--font-serif);font-size:19px;font-weight:700;letter-spacing:-.01em}
-.modal-card p{margin:0 0 12px;font-size:14px;line-height:1.72;color:var(--ink-2);position:relative}
-.modal-card .mrow{display:grid;gap:9px;margin-top:16px;position:relative}
-.modal-card .btn{width:100%;padding:13px}
+/* toast */
 .toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translate(-50%,12px);
   z-index:50;background:var(--ink);color:var(--paper);font-size:13.5px;padding:11px 18px;max-width:90vw;
   border:1px solid var(--gold-soft);opacity:0;transition:opacity .25s,transform .25s;pointer-events:none;line-height:1.5}
@@ -414,7 +400,7 @@ select:disabled{color:var(--faint)}
             <input type="text" id="ownEmail" inputmode="email" autocomplete="email" spellcheck="false" placeholder="예: seoyeon@example.com" maxlength="80" enterkeyhint="next">
           </label>
         </div>
-        <p class="note">이메일은 결제하실 때 감정서와 부적 카드를 보내 드릴 곳입니다. 비워 두셔도 풀이는 그대로입니다.</p>
+        <p class="note">이메일은 선택 입력입니다. 적어 두시면 이 기기에만 기억해 두며, 비워 두셔도 풀이는 그대로입니다.</p>
 
         <div class="field" style="margin-top:16px">
           <span class="lbl">생년월일</span>
@@ -481,26 +467,13 @@ select:disabled{color:var(--faint)}
   <!-- ══ 결과 ══ -->
   <section id="resultView" hidden>
     <div id="summarySlot"></div>
-    <div id="promoSlot"></div>
-    <div id="reportSlot" hidden></div>
+    <div id="freeSlot"></div>
+    <div id="reportSlot"></div>
     <div id="footSlot"></div>
     <p style="margin:22px 0 0"><button type="button" class="linkish" id="editBtn">입력 내용 수정하기</button></p>
   </section>
 </main>
 
-<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-card">
-    <h3 id="modalTitle">결제 연동 준비 중입니다</h3>
-    <p id="modalBody">심화 리포트는 연말 특가 <strong>15,000원</strong>(정가 35,000원)으로 준비되어 있습니다. 지금은 결제 연동 직전 단계라 실제 결제는 이루어지지 않습니다.</p>
-    <p id="modalMailLine">결제가 완료되면 <strong id="modalEmail">입력하신 이메일</strong>로 전체 감정서와 행운 부적 카드가 발송됩니다.</p>
-    <p id="modalMailNote" hidden>이메일을 아직 입력하지 않으셨습니다. 결제 전에 <a href="#ownEmail" id="modalMailJump" style="color:var(--ink)">입력란</a>에 적어 두시면 그 주소로 보내 드립니다.</p>
-    <p>그 전에라도, 아래 버튼으로 <strong>전체 감정서를 지금 바로 펼쳐</strong> 내용을 살펴보실 수 있습니다.</p>
-    <div class="mrow">
-      <button type="button" class="btn primary" id="modalOpen">전체 심화 리포트 미리보기 열기</button>
-      <button type="button" class="btn" id="modalClose">닫기</button>
-    </div>
-  </div>
-</div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -1461,7 +1434,7 @@ global.READ_DATA = { STEM: STEM, ELEM: ELEM, SIGN: SIGN, SIGN_EL: SIGN_EL, MOD: 
 })(window);
 
 /* ══════════════════════════════════════════════════════════════════
-   판독문 생성 — 요약 · 할인 배너 · 심화 감정 · 부적 카드
+   판독문 생성 — 요약 · 무료 안내 · 심화 감정 · 부적 카드
    ─ 사람의 사주를 풀 듯, 관계의 결을 읽는 문장으로 씁니다.
    ══════════════════════════════════════════════════════════════════ */
 (function (global) {
@@ -1834,21 +1807,20 @@ function buildSummary(c) {
   return h;
 }
 
-/* ── 할인 배너 ── */
-function promoHTML(c) {
+/* ── 무료 안내와 심화 리포트 토글 ── */
+function freeHTML(c) {
   var x = c ? ctx(c) : null;
   var petName = x ? esc(x.petName) : '이 아이';
+  var petWith = x ? esc(J(x.petName, '와', '과')) : '이 아이와';
   var ownName = x ? esc(x.ownerShort) : '보호자';
-  return '<div class="promo" id="promo">' +
-    '<span class="promo-badge">연말 특별판</span>' +
-    '<h3>2026 연말 감정(鑑定) 리포트</h3>' +
-    '<p class="desc">위의 기본 판독은 그대로 두고, 심화 감정에서 이 아이와 보호자의 기질과 궁합, 전생의 인연, 함께하는 시간, 2026–2027년의 세운과 달마다의 흐름, 남기신 고민, 그리고 각자의 행운과 부적 카드까지 여덟 장으로 풀어 드립니다.</p>' +
+  return '<div class="free-note" id="freeNote">' +
+    '<span class="free-badge">전체 무료 공개</span>' +
+    '<h3>여덟 장 심화 감정(鑑定) 리포트</h3>' +
+    '<p class="desc">기본 판독 아래에 ' + petWith + ' ' + ownName + '님의 기질과 궁합, 전생의 인연, 마음 헤아림, 2026–2027년의 세운과 대운, 행운의 요소, 남기신 고민 추가 풀이, 행복·행운 부적 카드까지 여덟 장을 모두 무료로 펼쳐 두었습니다.</p>' +
     '<ol><li>타고난 기질 정밀 풀이</li><li>' + ownName + ' × ' + petName + ' 궁합 정밀 분석 — 장점과 보완</li><li>전생과 전생의 인연</li>' +
     '<li>마음 헤아림과 함께하는 시간</li><li>2026–2027 세운과 대운</li><li>행운의 요소와 잘 맞는 장소</li><li>남기신 고민 추가 풀이</li><li>행복·행운 부적 카드</li></ol>' +
-    '<div class="prices"><s>정가 35,000원</s><span class="now">15,000원</span><span class="pct">57% 할인</span></div>' +
-    '<div class="promo-actions">' +
-    '<button type="button" class="btn primary" id="buyBtn">심화 리포트 구매하기</button>' +
-    '<button type="button" class="btn ghost" id="previewBtn" style="border-color:var(--gold);color:var(--ink)">전체 심화 리포트 미리보기 열기</button>' +
+    '<div class="free-actions">' +
+    '<button type="button" class="btn primary" id="toggleReportBtn" aria-expanded="true" aria-controls="reportSlot">심화 리포트 접기</button>' +
     '</div></div>';
 }
 
@@ -3410,7 +3382,7 @@ function chapterCard(c, x) {
     '<div class="cardsave"><div><h4>인연록 · 행복·행운 부적 카드</h4>' +
     '<p>1080 × 1440 PNG. 저장하면 사진 앱이나 파일에 남습니다. 그림은 넣지 않고 한자와 선으로만 그렸습니다.</p>' +
     '<div style="margin-top:12px"><button type="button" class="btn primary" id="saveCard" style="min-width:0;width:auto">부적 카드 이미지 저장</button></div></div>' +
-    '<canvas id="cardPreview" width="1080" height="1440" aria-label="행복·행운 부적 카드 미리보기"></canvas></div>');
+    '<canvas id="cardPreview" width="1080" height="1440" aria-label="행복·행운 부적 카드"></canvas></div>');
 }
 
 function reportHTML(c, concern) {
@@ -3429,7 +3401,7 @@ function reportHTML(c, concern) {
 }
 
 global.READING = {
-  ctx: ctx, buildSummary: buildSummary, promoHTML: promoHTML, reportHTML: reportHTML,
+  ctx: ctx, buildSummary: buildSummary, freeHTML: freeHTML, reportHTML: reportHTML,
   svgSign: svgSign, esc: esc, matchTopics: matchTopics, summaryBullets: summaryBullets,
   elN: elN, elS: elS, elO: elO, elT: elT, bond: bond, hourLabelOf: hourLabelOf,
   luckBoxes: luckBoxes, personalNumber: personalNumber
@@ -3526,7 +3498,7 @@ function seg(id, onPick) {
   });
 }
 
-/* ── 토스트 & 모달 ── */
+/* ── 토스트 ── */
 var toastTimer = null;
 function toast(msg) {
   var t = $('toast');
@@ -3534,15 +3506,6 @@ function toast(msg) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(function () { t.classList.remove('on'); }, 2600);
 }
-function openModal() {
-  var em = ($('ownEmail').value || '').trim();
-  var slot = $('modalEmail'), note = $('modalMailNote');
-  if (em) { slot.textContent = em; if (note) note.hidden = true; }
-  else { slot.textContent = '입력하신 이메일'; if (note) note.hidden = false; }
-  $('modal').hidden = false;
-  document.documentElement.style.overflow = 'hidden';
-}
-function closeModal() { $('modal').hidden = true; document.documentElement.style.overflow = ''; }
 
 /* ── 입력 읽기/쓰기 ── */
 function hourOf(id) { var v = $(id).value; return v === '' ? null : +v; }
@@ -3602,9 +3565,9 @@ function clearErr() { $('formErr').classList.remove('on'); }
 function render(core, concern) {
   state.core = core; state.concern = concern;
   $('summarySlot').innerHTML = R.buildSummary(core);
-  $('promoSlot').innerHTML = R.promoHTML(core);
+  $('freeSlot').innerHTML = R.freeHTML(core);
   $('reportSlot').innerHTML = R.reportHTML(core, concern);
-  $('reportSlot').hidden = true;
+  $('reportSlot').hidden = false;
   $('footSlot').innerHTML = footHTML(core);
   $('formView').hidden = true;
   $('resultView').hidden = false;
@@ -3622,9 +3585,8 @@ function footHTML(c) {
 }
 
 function wireResult(core, concern) {
-  var previewBtn = $('previewBtn'), buyBtn = $('buyBtn');
-  if (previewBtn) previewBtn.addEventListener('click', function () { toggleReport(); });
-  if (buyBtn) buyBtn.addEventListener('click', openModal);
+  var toggleBtn = $('toggleReportBtn');
+  if (toggleBtn) toggleBtn.addEventListener('click', function () { toggleReport(); });
   var save = $('saveCard');
   if (save) {
     save.addEventListener('click', function () { downloadCard(core); });
@@ -3640,19 +3602,19 @@ function wireResult(core, concern) {
 }
 
 function toggleReport(force) {
-  var rep = $('reportSlot'), pb = $('previewBtn');
+  var rep = $('reportSlot'), pb = $('toggleReportBtn');
   var open = (typeof force === 'boolean') ? force : rep.hidden;
   if (open) {
     rep.hidden = false;
     drawCard($('cardPreview'), state.core);
-    if (pb) pb.textContent = '심화 리포트 접기';
+    if (pb) { pb.textContent = '심화 리포트 접기'; pb.setAttribute('aria-expanded', 'true'); }
     toast('심화 리포트를 펼쳤습니다. 끝까지 살펴보세요.');
     setTimeout(function () { rep.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
   } else {
     rep.hidden = true;
-    if (pb) pb.textContent = '전체 심화 리포트 미리보기 열기';
-    var pr = $('promo');
-    if (pr) pr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (pb) { pb.textContent = '심화 리포트 함께 보기'; pb.setAttribute('aria-expanded', 'false'); }
+    var fn = $('freeNote');
+    if (fn) fn.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 }
 
@@ -4287,24 +4249,6 @@ function init() {
     $('resultView').hidden = true;
     $('formView').hidden = false;
     window.scrollTo({ top: 0, behavior: 'auto' });
-  });
-
-  $('modalClose').addEventListener('click', closeModal);
-  $('modal').addEventListener('click', function (e) { if (e.target === $('modal')) closeModal(); });
-  $('modalOpen').addEventListener('click', function () {
-    closeModal();
-    toggleReport(true);
-  });
-  var jump = $('modalMailJump');
-  if (jump) jump.addEventListener('click', function (ev) {
-    ev.preventDefault();
-    closeModal();
-    $('resultView').hidden = true; $('formView').hidden = false;
-    $('ownEmail').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    setTimeout(function () { $('ownEmail').focus(); }, 320);
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && !$('modal').hidden) closeModal();
   });
 
   updateCount();
