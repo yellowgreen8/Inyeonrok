@@ -1811,7 +1811,7 @@ function buildSummary(c) {
 function freeHTML(c) {
   var x = c ? ctx(c) : null;
   var petName = x ? esc(x.petName) : '이 아이';
-  var petWith = x ? esc(J(x.petName, '와', '과')) : '이 아이와';
+  var petWith = x ? esc(J(x.petName, '과', '와')) : '이 아이와';
   var ownName = x ? esc(x.ownerShort) : '보호자';
   return '<div class="free-note" id="freeNote">' +
     '<span class="free-badge">전체 무료 공개</span>' +
