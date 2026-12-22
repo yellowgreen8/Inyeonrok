@@ -3,5 +3,5 @@
 반려동물과 보호자의 사주·별자리 궁합을 풀어 보는 「인연록」 미니앱의 체험용 정적 웹페이지입니다.
 파일 하나(`index.html`)로 완전히 오프라인에서 동작하며, 만세력(음양력·24절기) 데이터가 내장되어 있습니다.
 
-- 체험 주소: https://yellowgreen8.github.io/inyeonrok/
+- 체험 주소: https://yellowgreen8.github.io/Inyeonrok/
 - 예시 입력: 보호자 `김서연`, 아이 `마루` (실존 인물과 무관한 가상의 예시)
